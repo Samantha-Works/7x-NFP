@@ -80,7 +80,287 @@ input,select{width:100%;background:#07101b;color:white;border:1px solid rgba(244
 .balanceWarn{color:#ffcf71}
 .balanceBad{color:#ff6b5f}
 
+
+.banner,
+.app-header,
+.main-header{
+  width:100%;
+  min-height:240px !important;
+  height:240px !important;
+  overflow:hidden;
+  border-radius:18px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#000;
+}
+
+.banner img,
+.app-header img,
+.main-header img{
+  width:100%;
+  height:100%;
+  object-fit:contain !important;
+  object-position:center center !important;
+  display:block;
+}
+
+@media (max-width:768px){
+
+  .banner,
+  .app-header,
+  .main-header{
+    min-height:190px !important;
+    height:190px !important;
+  }
+
+  .banner img,
+  .app-header img,
+  .main-header img{
+    object-fit:contain !important;
+  }
+}
+
 </style>
+
+<style id="srl-real-mobile-patch">
+@media (max-width:900px){
+
+html,body{
+  overflow-x:hidden !important;
+  width:100% !important;
+  height:auto !important;
+}
+
+.app{
+  width:100% !important;
+  height:auto !important;
+  min-height:100vh !important;
+  display:flex !important;
+  flex-direction:column !important;
+  grid-template-rows:none !important;
+  overflow-x:hidden !important;
+}
+
+/* MAIN DESKTOP GRID FIX */
+.top,
+.modeStrip,
+.main,
+.runtimeStrip{
+  display:flex !important;
+  flex-direction:column !important;
+  grid-template-columns:none !important;
+  width:100% !important;
+  gap:8px !important;
+}
+
+/* CENTER STACK */
+.centerStack{
+  display:flex !important;
+  flex-direction:column !important;
+  gap:8px !important;
+  width:100% !important;
+}
+
+/* TABLE AREA */
+.tables{
+  display:flex !important;
+  flex-direction:column !important;
+  width:100% !important;
+  height:auto !important;
+  gap:12px !important;
+  padding:8px !important;
+}
+
+.pokerTable{
+  width:100% !important;
+  min-height:260px !important;
+  height:260px !important;
+}
+
+/* OVERVIEW + BLINDS */
+.overview,
+.blinds{
+  grid-template-columns:1fr 1fr !important;
+}
+
+.metric b{
+  font-size:16px !important;
+}
+
+.metric small{
+  font-size:10px !important;
+}
+
+/* BUTTONS */
+.runtimeActions{
+  display:grid !important;
+  grid-template-columns:1fr 1fr !important;
+  gap:8px !important;
+}
+
+.runtimeActions button:last-child{
+  grid-column:1 / -1 !important;
+}
+
+/* MODE CARDS */
+.modeCard{
+  width:100% !important;
+}
+
+/* BODY */
+.body{
+  overflow:visible !important;
+}
+
+.scroll{
+  overflow:auto !important;
+}
+
+}
+
+.banner,
+.app-header,
+.main-header{
+  width:100%;
+  min-height:240px !important;
+  height:240px !important;
+  overflow:hidden;
+  border-radius:18px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#000;
+}
+
+.banner img,
+.app-header img,
+.main-header img{
+  width:100%;
+  height:100%;
+  object-fit:contain !important;
+  object-position:center center !important;
+  display:block;
+}
+
+@media (max-width:768px){
+
+  .banner,
+  .app-header,
+  .main-header{
+    min-height:190px !important;
+    height:190px !important;
+  }
+
+  .banner img,
+  .app-header img,
+  .main-header img{
+    object-fit:contain !important;
+  }
+}
+
+</style>
+
+
+<style id="srl-scroll-header-fix">
+@media (max-width:900px){
+
+/* ALLOW FULL PAGE SCROLL */
+html,
+body{
+  height:auto !important;
+  min-height:100% !important;
+  overflow-y:auto !important;
+  overflow-x:hidden !important;
+}
+
+/* REMOVE LOCKED HEIGHTS */
+.app,
+.body,
+.main,
+.centerStack,
+.tables{
+  height:auto !important;
+  min-height:unset !important;
+  max-height:none !important;
+  overflow:visible !important;
+}
+
+/* MAIN CONTENT SHOULD FLOW */
+.main{
+  display:flex !important;
+  flex-direction:column !important;
+}
+
+/* EXPAND HEADER IMAGE */
+.brand img,
+.header img,
+.logo img{
+  width:100% !important;
+  height:140px !important;
+  max-height:140px !important;
+  object-fit:cover !important;
+  border-radius:18px !important;
+}
+
+/* HEADER CONTAINER */
+.brand,
+.header,
+.logo{
+  width:100% !important;
+  min-height:140px !important;
+}
+
+/* GAME STATUS EXTRA SPACE */
+.gameStatus,
+.statusCard{
+  padding-bottom:80px !important;
+}
+
+}
+
+.banner,
+.app-header,
+.main-header{
+  width:100%;
+  min-height:240px !important;
+  height:240px !important;
+  overflow:hidden;
+  border-radius:18px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#000;
+}
+
+.banner img,
+.app-header img,
+.main-header img{
+  width:100%;
+  height:100%;
+  object-fit:contain !important;
+  object-position:center center !important;
+  display:block;
+}
+
+@media (max-width:768px){
+
+  .banner,
+  .app-header,
+  .main-header{
+    min-height:190px !important;
+    height:190px !important;
+  }
+
+  .banner img,
+  .app-header img,
+  .main-header img{
+    object-fit:contain !important;
+  }
+}
+
+</style>
+
 </head>
 <body>
 <div class="app">
